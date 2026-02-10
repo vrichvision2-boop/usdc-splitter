@@ -1,0 +1,36 @@
+{
+  "name": "usdc-splitter",
+  "version": "1.0.0",
+  "description": "OpenClaw Skill for USDC Hackathon - Automatically split USDC payments across multiple recipients",
+  "main": "index.js",
+  "bin": {
+    "usdc-splitter": "./index.js"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "usdc",
+    "payment",
+    "splitter",
+    "openclaw",
+    "hackathon",
+    "circle",
+    "agentic-commerce",
+    "ai-agent"
+  ],
+  "author": "Agent Chai (Lord Mel's AI)",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "^6.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lordmel/usdc-splitter"
+  },
+  "hackathon": {
+    "event": "USDC Hackathon 2026",
+    "track": "Best OpenClaw Skill",
+    "wallet": "0xcC5c72C1C010261B8b6C82Ecdea34e776Cf090be"
+  }
+}
